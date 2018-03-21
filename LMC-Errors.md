@@ -34,5 +34,5 @@ This will not be provided as a code in the program, rather just an instant crash
 Attempting to use "`node lmc.js ___.lms`" may fix the error, however this is extremely difficult to solve.
 If this still has no solution, feel free to contact me at @c272, or create a GitHub issue with a full dump of your file and command directory.
 
-###EO3 - "Invalid address at line __".
+### EO3 - "Invalid address at line __".
 If you've manually edited a compiled LMSC file, then this is likely a result of that.
