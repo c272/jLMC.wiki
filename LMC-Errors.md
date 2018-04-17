@@ -1,4 +1,4 @@
-In the LMC interpreter, there are several error codes that are largely unexplained to the end user. This page is an extended description of these errors, and how to solve problems you may be having with them. If you're looking for errors upon compiling an Assembly script, please refer to the "LMSC Errors" page, found [here.](unfinished)
+In the LMC interpreter, there are several error codes that are largely unexplained to the end user. This page is an extended description of these errors, and how to solve problems you may be having with them. If you're looking for errors upon compiling an Assembly script, please refer to the "LMSC Errors" page, found [here.](LMSC-errors)
 
 ### EO0 - "Usage is lmc.js ____.LMS".
 If you receive this error, you've likely configured your command line parameters incorrectly. This can be caused by:
