@@ -1,1 +1,1 @@
-d
+In the LMSC compiler, there are several error codes that are largely unexplained to the end user. This page is an extended description of these errors, and how to solve problems you may be having with them. If you're looking for errors upon interpreting a .LMC compiled script, please refer to the "LMC Errors" page, found [here](lmc-errors).
