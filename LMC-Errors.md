@@ -36,3 +36,26 @@ If this still has no solution, feel free to contact me at @c272, or create a Git
 
 ### EO3 - "Invalid address at line __".
 If you've manually edited a compiled LMSC file, then this is likely a result of that.
+Reverting the file back to it's previous state will work most of the time.
+If this provides no solution, contact me at @c272 for support, or create a GitHub issue with a full dump of your file and command directory.
+
+### EO4: "Address out of range at line __"
+This means that one of the memory addresses stated in the .LMC file are out of range for the compiler, meaning either below zero or above 99. This will nearly always be due to manual editing of the file.
+Reverting the file back to it's previous state will work most of the time.
+If this provides no solution, contact me at @c272 for support, or create a GitHub issue with a full dump of your file and command directory.
+
+### EO5: "Invalid opcode length, address __"
+The operation codes stated in .LMC files always have to be three characters long. If they aren't this error will be thrown at runtime, or at compile. This will never be implemented by the editor, and will always be due to user editing of the file. Because of this, the only solution is to revert the file back to a working state.
+If this provides no solution, contact me at @c272 for support, or create a GitHub issue with a full dump of your file and command directory.
+
+### EO6: "Invalid operation at address __ , operation __. Have you placed data before a halt?"
+When this error is thrown, go into the .LMC file and search for the address shown on screen. The opcode to the right of the address is invalid, and either needs to be changed or moved. This is most common when people place bits of data before the halt command, causing the interpreter to try and run the data slot as actual code. Place data after the halt to fix the issue, or get a valid opcode.
+If this provides no solution, contact me at @c272 for support, or create a GitHub issue with a full dump of your file and command directory.
+
+### EO7: "Accumulator overflow, val>999."
+This only ever occurs when the result of two numbers being added in the accumulator creates a value which is over 999. This cannot be stored in a data slot or in the accumulator, and would cause a buffer overflow in the real LMC. You can fix this by decreasing the values of the numbers being added.
+If this provides no solution, contact me at @c272 for support, or create a GitHub issue with a full dump of your file and command directory.
+
+### EO8: "File version ahead of interpreter, download latest source."
+If you're trying to use the latest version of the compiler with an older interpreter, this error will be thrown, to avoid compatibility issues between different versions of files and their syntax.
+To fix this, you must recompile your file with an older compiler, or download the newest version of the interpreter.
